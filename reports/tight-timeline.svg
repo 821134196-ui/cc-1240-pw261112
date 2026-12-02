@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="700.0" viewBox="0 0 1180 700.0" font-family="system-ui,-apple-system,&quot;Segoe UI&quot;,sans-serif" role="img" aria-label="加压场景：更强争抢 + 更慢回写：两种策略内存时间线对比">
+<rect width="1180" height="700.0" fill="#fcfcfb"/>
+<text x="70" y="30" font-size="19" font-weight="700" fill="#0b0b0b">节点内存模拟：后台回写 × 关键服务重启 同到 —— 两策略时间线对比</text>
+<line x1="70" y1="52" x2="92" y2="52" stroke="#2a78d6" stroke-width="2.6" stroke-linecap="round"/>
+<text x="100" y="56" font-size="12" fill="#52514e">即时流动性（空闲+干净缓存）</text>
+<line x1="294" y1="52" x2="316" y2="52" stroke="#eb6834" stroke-width="2.6" stroke-linecap="round"/>
+<text x="324" y="56" font-size="12" fill="#52514e">待回写共享脏页</text>
+<line x1="434" y1="52" x2="456" y2="52" stroke="#d03b3b" stroke-width="1.8" stroke-dasharray="5 3"/>
+<text x="464" y="56" font-size="12" fill="#52514e">重启需求 300 MiB</text>
+<rect x="634" y="45" width="22" height="12" rx="3" fill="#d03b3b" fill-opacity="0.14" stroke="#d03b3b" stroke-opacity="0.5"/>
+<text x="664" y="56" font-size="12" fill="#52514e">重启停顿窗口</text>
+<rect x="762" y="45" width="22" height="12" rx="3" fill="#6250d6" fill-opacity="0.14" stroke="#6250d6" stroke-opacity="0.5"/>
+<text x="792" y="56" font-size="12" fill="#52514e">低优先级冻结区间</text>
+<text x="70" y="94.0" font-size="14" font-weight="700" fill="#0b0b0b">策略一 · 先回收 reclaim-first</text>
+<text x="1000" y="94.0" font-size="12.5" font-weight="600" fill="#b3261e" text-anchor="end">● 停顿 14.10s · SLO 12s 核对 FAIL（超 2.10s）</text>
+<line x1="70" y1="340.0" x2="1000" y2="340.0" stroke="#e1e0d9" stroke-width="1"/>
+<text x="60" y="344.0" font-size="11" fill="#898781" text-anchor="end" style="font-variant-numeric:tabular-nums">0</text>
+<line x1="70" y1="298.6" x2="1000" y2="298.6" stroke="#e1e0d9" stroke-width="1"/>
+<text x="60" y="302.6" font-size="11" fill="#898781" text-anchor="end" style="font-variant-numeric:tabular-nums">100</text>
+<line x1="70" y1="257.1" x2="1000" y2="257.1" stroke="#e1e0d9" stroke-width="1"/>
+<text x="60" y="261.1" font-size="11" fill="#898781" text-anchor="end" style="font-variant-numeric:tabular-nums">200</text>
+<line x1="70" y1="215.7" x2="1000" y2="215.7" stroke="#e1e0d9" stroke-width="1"/>
+<text x="60" y="219.7" font-size="11" fill="#898781" text-anchor="end" style="font-variant-numeric:tabular-nums">300</text>
+<line x1="70" y1="174.3" x2="1000" y2="174.3" stroke="#e1e0d9" stroke-width="1"/>
+<text x="60" y="178.3" font-size="11" fill="#898781" text-anchor="end" style="font-variant-numeric:tabular-nums">400</text>
+<line x1="70" y1="132.9" x2="1000" y2="132.9" stroke="#e1e0d9" stroke-width="1"/>
+<text x="60" y="136.9" font-size="11" fill="#898781" text-anchor="end" style="font-variant-numeric:tabular-nums">500</text>
+<line x1="70.0" y1="340.0" x2="70.0" y2="345.0" stroke="#c3c2b7" stroke-width="1"/>
+<text x="70.0" y="359.0" font-size="11" fill="#898781" text-anchor="middle" style="font-variant-numeric:tabular-nums">0</text>
+<line x1="154.5" y1="340.0" x2="154.5" y2="345.0" stroke="#c3c2b7" stroke-width="1"/>
+<text x="154.5" y="359.0" font-size="11" fill="#898781" text-anchor="middle" style="font-variant-numeric:tabular-nums">2</text>
+<line x1="239.1" y1="340.0" x2="239.1" y2="345.0" stroke="#c3c2b7" stroke-width="1"/>
+<text x="239.1" y="359.0" font-size="11" fill="#898781" text-anchor="middle" style="font-variant-numeric:tabular-nums">4</text>
+<line x1="323.6" y1="340.0" x2="323.6" y2="345.0" stroke="#c3c2b7" stroke-width="1"/>
+<text x="323.6" y="359.0" font-size="11" fill="#898781" text-anchor="middle" style="font-variant-numeric:tabular-nums">6</text>
+<line x1="408.2" y1="340.0" x2="408.2" y2="345.0" stroke="#c3c2b7" stroke-width="1"/>
+<text x="408.2" y="359.0" font-size="11" fill="#898781" text-anchor="middle" style="font-variant-numeric:tabular-nums">8</text>
+<line x1="492.7" y1="340.0" x2="492.7" y2="345.0" stroke="#c3c2b7" stroke-width="1"/>
+<text x="492.7" y="359.0" font-size="11" fill="#898781" text-anchor="middle" style="font-variant-numeric:tabular-nums">10</text>
+<line x1="577.3" y1="340.0" x2="577.3" y2="345.0" stroke="#c3c2b7" stroke-width="1"/>
+<text x="577.3" y="359.0" font-size="11" fill="#898781" text-anchor="middle" style="font-variant-numeric:tabular-nums">12</text>
+<line x1="661.8" y1="340.0" x2="661.8" y2="345.0" stroke="#c3c2b7" stroke-width="1"/>
+<text x="661.8" y="359.0" font-size="11" fill="#898781" text-anchor="middle" style="font-variant-numeric:tabular-nums">14</text>
+<line x1="746.4" y1="340.0" x2="746.4" y2="345.0" stroke="#c3c2b7" stroke-width="1"/>
+<text x="746.4" y="359.0" font-size="11" fill="#898781" text-anchor="middle" style="font-variant-numeric:tabular-nums">16</text>
+<line x1="830.9" y1="340.0" x2="830.9" y2="345.0" stroke="#c3c2b7" stroke-width="1"/>
+<text x="830.9" y="359.0" font-size="11" fill="#898781" text-anchor="middle" style="font-variant-numeric:tabular-nums">18</text>
+<line x1="915.5" y1="340.0" x2="915.5" y2="345.0" stroke="#c3c2b7" stroke-width="1"/>
+<text x="915.5" y="359.0" font-size="11" fill="#898781" text-anchor="middle" style="font-variant-numeric:tabular-nums">20</text>
+<line x1="1000.0" y1="340.0" x2="1000.0" y2="345.0" stroke="#c3c2b7" stroke-width="1"/>
+<text x="1000.0" y="359.0" font-size="11" fill="#898781" text-anchor="middle" style="font-variant-numeric:tabular-nums">22</text>
+<line x1="70" y1="340.0" x2="1000" y2="340.0" stroke="#c3c2b7" stroke-width="1.2"/>
+<text x="24" y="224" font-size="12" fill="#52514e" text-anchor="middle" transform="rotate(-90 24 224)">MiB</text>
+<line x1="661.8" y1="108.0" x2="661.8" y2="340.0" stroke="#c3c2b7" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="667.8" y="122.0" font-size="11" fill="#898781">压力消退 14s</text>
+<rect x="70" y="108.0" width="596.0" height="232.0" fill="#d03b3b" fill-opacity="0.09"/>
+<text x="78" y="160.0" font-size="11.5" font-weight="700" fill="#b3261e">■ 重启停顿窗口 14.10s</text>
+<line x1="70" y1="215.7" x2="1000" y2="215.7" stroke="#d03b3b" stroke-width="1.6" stroke-dasharray="7 4"/>
+<text x="994" y="208.7" font-size="11.5" font-weight="600" fill="#b3261e" text-anchor="end">重启需求 300 MiB</text>
+<path d="M70.0,199.1 L74.2,199.9 L78.5,200.6 L82.7,201.4 L86.9,202.1 L91.1,202.9 L95.4,203.6 L99.6,204.4 L103.8,205.1 L108.0,205.9 L112.3,206.6 L116.5,207.3 L120.7,208.1 L125.0,208.8 L129.2,209.6 L133.4,210.3 L137.6,211.1 L141.9,211.8 L146.1,212.6 L150.3,213.3 L154.5,214.1 L158.8,214.8 L163.0,215.5 L167.2,216.3 L171.5,217.0 L175.7,217.8 L179.9,218.5 L184.1,219.3 L188.4,220.0 L192.6,220.8 L196.8,221.5 L201.0,222.3 L205.3,223.0 L209.5,223.8 L213.7,224.5 L218.0,225.2 L222.2,226.0 L226.4,226.7 L230.6,227.5 L234.9,228.2 L239.1,229.0 L243.3,229.7 L247.5,230.5 L251.8,231.2 L256.0,232.0 L260.2,232.7 L264.5,233.4 L268.7,234.2 L272.9,234.9 L277.1,235.7 L281.4,236.4 L285.6,237.2 L289.8,237.9 L294.0,238.7 L298.3,239.4 L302.5,240.2 L306.7,240.9 L311.0,241.6 L315.2,242.4 L319.4,243.1 L323.6,243.9 L327.9,244.6 L332.1,245.4 L336.3,246.1 L340.5,246.9 L344.8,247.6 L349.0,248.4 L353.2,249.1 L357.5,249.9 L361.7,250.6 L365.9,251.3 L370.1,252.1 L374.4,252.8 L378.6,253.6 L382.8,254.3 L387.0,255.1 L391.3,255.8 L395.5,256.6 L399.7,257.3 L404.0,258.1 L408.2,258.8 L412.4,259.5 L416.6,260.3 L420.9,261.0 L425.1,261.8 L429.3,262.5 L433.5,263.3 L437.8,264.0 L442.0,264.8 L446.2,265.5 L450.5,266.3 L454.7,267.0 L458.9,267.7 L463.1,268.5 L467.4,269.2 L471.6,270.0 L475.8,270.7 L480.0,271.5 L484.3,272.2 L488.5,273.0 L492.7,273.7 L497.0,274.5 L501.2,275.2 L505.4,276.0 L509.6,276.7 L513.9,277.4 L518.1,278.2 L522.3,278.9 L526.5,279.7 L530.8,280.4 L535.0,281.2 L539.2,281.9 L543.5,282.7 L547.7,283.4 L551.9,284.2 L556.1,284.9 L560.4,285.6 L564.6,286.4 L568.8,287.1 L573.0,287.9 L577.3,288.6 L581.5,289.4 L585.7,290.1 L590.0,290.9 L594.2,291.6 L598.4,292.4 L602.6,293.1 L606.9,293.8 L611.1,294.6 L615.3,295.3 L619.5,296.1 L623.8,296.8 L628.0,297.6 L632.2,298.3 L636.5,299.1 L640.7,299.8 L644.9,300.6 L649.1,301.3 L653.4,302.1 L657.6,302.8 L661.8,303.5 L666.0,305.2 L670.3,307.0 L674.5,308.7 L678.7,310.4 L683.0,312.1 L687.2,313.8 L691.4,315.5 L695.6,317.2 L699.9,318.9 L704.1,320.6 L708.3,322.3 L712.5,324.0 L716.8,325.7 L721.0,327.4 L725.2,329.1 L729.5,330.8 L733.7,332.5 L737.9,334.2 L742.1,335.9 L746.4,337.6 L750.6,339.3 L754.8,339.9 L759.0,339.9 L763.3,339.9 L767.5,339.9 L771.7,339.9 L776.0,339.9 L780.2,339.9 L784.4,339.9 L788.6,339.9 L792.9,339.9 L797.1,339.9 L801.3,339.9 L805.5,339.9 L809.8,339.9 L814.0,339.9 L818.2,339.9 L822.5,339.9 L826.7,339.9 L830.9,339.9 L835.1,339.9 L839.4,339.9 L843.6,339.9 L847.8,339.9 L852.0,339.9 L856.3,339.9 L860.5,339.9 L864.7,339.9 L869.0,339.9 L873.2,339.9 L877.4,339.9 L881.6,339.9 L885.9,339.9 L890.1,339.9 L894.3,339.9 L898.5,339.9 L902.8,339.9 L907.0,339.9 L911.2,339.9 L915.5,339.9 L919.7,339.9 L923.9,339.9 L928.1,339.9 L932.4,339.9 L936.6,339.9 L940.8,339.9 L945.0,339.9 L949.3,339.9 L953.5,339.9 L957.7,339.9 L962.0,339.9 L966.2,339.9 L970.4,339.9 L974.6,339.9 L978.9,339.9 L983.1,339.9 L987.3,339.9 L991.5,339.9 L995.8,339.9 L1000.0,339.9" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.95"><title>待回写共享脏页积压（MiB）</title></path>
+<path d="M70.0,250.5 L74.2,250.9 L78.5,251.3 L82.7,251.6 L86.9,252.0 L91.1,252.4 L95.4,252.8 L99.6,253.1 L103.8,253.5 L108.0,253.9 L112.3,254.2 L116.5,254.6 L120.7,255.0 L125.0,255.4 L129.2,255.7 L133.4,256.1 L137.6,256.5 L141.9,256.9 L146.1,257.2 L150.3,257.6 L154.5,258.0 L158.8,258.3 L163.0,258.7 L167.2,259.1 L171.5,259.5 L175.7,259.8 L179.9,260.2 L184.1,260.6 L188.4,261.0 L192.6,261.3 L196.8,261.7 L201.0,262.1 L205.3,262.4 L209.5,262.8 L213.7,263.2 L218.0,263.6 L222.2,263.9 L226.4,264.3 L230.6,264.7 L234.9,265.1 L239.1,265.4 L243.3,265.8 L247.5,266.2 L251.8,266.5 L256.0,266.9 L260.2,267.3 L264.5,267.7 L268.7,268.0 L272.9,268.4 L277.1,268.8 L281.4,269.2 L285.6,269.5 L289.8,269.9 L294.0,270.3 L298.3,270.6 L302.5,271.0 L306.7,271.4 L311.0,271.3 L315.2,271.0 L319.4,270.7 L323.6,270.4 L327.9,270.1 L332.1,269.8 L336.3,269.5 L340.5,269.2 L344.8,268.9 L349.0,268.7 L353.2,268.4 L357.5,268.1 L361.7,267.8 L365.9,267.5 L370.1,267.2 L374.4,266.9 L378.6,266.2 L382.8,265.5 L387.0,264.8 L391.3,264.1 L395.5,263.4 L399.7,262.7 L404.0,262.0 L408.2,261.3 L412.4,260.6 L416.6,259.9 L420.9,259.2 L425.1,258.5 L429.3,257.8 L433.5,257.1 L437.8,256.4 L442.0,255.7 L446.2,254.9 L450.5,254.2 L454.7,253.5 L458.9,252.8 L463.1,252.1 L467.4,251.4 L471.6,250.7 L475.8,250.0 L480.0,249.3 L484.3,248.6 L488.5,247.9 L492.7,247.2 L497.0,246.5 L501.2,245.7 L505.4,245.0 L509.6,244.2 L513.9,243.5 L518.1,242.7 L522.3,242.0 L526.5,241.2 L530.8,240.5 L535.0,239.7 L539.2,239.0 L543.5,238.3 L547.7,237.5 L551.9,236.8 L556.1,236.0 L560.4,235.3 L564.6,234.5 L568.8,233.8 L573.0,233.0 L577.3,232.3 L581.5,231.5 L585.7,230.8 L590.0,230.0 L594.2,229.3 L598.4,228.6 L602.6,227.8 L606.9,227.1 L611.1,226.3 L615.3,225.6 L619.5,224.8 L623.8,224.1 L628.0,223.3 L632.2,222.6 L636.5,221.8 L640.7,221.1 L644.9,220.4 L649.1,219.6 L653.4,218.9 L657.6,218.1 L661.8,217.4 L666.0,215.7 L670.3,338.2 L674.5,336.5 L678.7,334.8 L683.0,333.1 L687.2,331.4 L691.4,329.7 L695.6,328.0 L699.9,326.3 L704.1,324.6 L708.3,322.9 L712.5,321.2 L716.8,319.5 L721.0,317.8 L725.2,316.1 L729.5,314.4 L733.7,312.7 L737.9,311.0 L742.1,309.3 L746.4,208.2 L750.6,206.5 L754.8,205.9 L759.0,205.9 L763.3,205.9 L767.5,205.9 L771.7,205.9 L776.0,205.9 L780.2,205.9 L784.4,205.9 L788.6,205.9 L792.9,205.9 L797.1,205.9 L801.3,205.9 L805.5,205.9 L809.8,205.9 L814.0,205.9 L818.2,205.9 L822.5,205.9 L826.7,205.9 L830.9,205.9 L835.1,205.9 L839.4,205.9 L843.6,205.9 L847.8,205.9 L852.0,205.9 L856.3,205.9 L860.5,205.9 L864.7,205.9 L869.0,205.9 L873.2,205.9 L877.4,205.9 L881.6,205.9 L885.9,205.9 L890.1,205.9 L894.3,205.9 L898.5,205.9 L902.8,205.9 L907.0,205.9 L911.2,205.9 L915.5,205.9 L919.7,205.9 L923.9,205.9 L928.1,205.9 L932.4,205.9 L936.6,205.9 L940.8,205.9 L945.0,205.9 L949.3,205.9 L953.5,205.9 L957.7,205.9 L962.0,205.9 L966.2,205.9 L970.4,205.9 L974.6,205.9 L978.9,205.9 L983.1,205.9 L987.3,205.9 L991.5,205.9 L995.8,205.9 L1000.0,205.9" fill="none" stroke="#2a78d6" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><title>即时流动性 = 空闲 + 干净缓存（MiB）</title></path>
+<circle cx="666.0" cy="215.7" r="5.5" fill="#d03b3b" stroke="#fcfcfb" stroke-width="2"><title>重启内存落实 t=14.10s，等待停顿 14.10s</title></circle>
+<text x="676.0" y="189.7" font-size="12" font-weight="700" fill="#0b0b0b" text-anchor="start" paint-order="stroke" stroke="#fcfcfb" stroke-width="3.5" stroke-linejoin="round">内存落实 t=14.10s</text>
+<circle cx="746.4" cy="208.2" r="3.4" fill="#52514e" stroke="#fcfcfb" stroke-width="1.6"><title>旧进程于 15.90s 退出，释放 240 MiB 匿名内存（只能随进程退出释放）</title></circle>
+<text x="758.4" y="233.2" font-size="11" font-weight="600" fill="#52514e" text-anchor="start" paint-order="stroke" stroke="#fcfcfb" stroke-width="3.5" stroke-linejoin="round">旧进程退出 +240 MiB</text>
+<circle cx="1008" cy="205.9" r="3" fill="#2a78d6"/><text x="1016" y="209.9" font-size="11.5" font-weight="600" fill="#52514e">流动性 324</text>
+<circle cx="1008" cy="336.0" r="3" fill="#eb6834"/><text x="1016" y="340.0" font-size="11.5" font-weight="600" fill="#52514e">脏页 0</text>
+<text x="70" y="394.0" font-size="14" font-weight="700" fill="#0b0b0b">策略二 · 先冻结 freeze-first</text>
+<text x="1000" y="394.0" font-size="12.5" font-weight="600" fill="#0ca30c" text-anchor="end">● 停顿 2.00s · SLO 12s 核对 PASS</text>
+<line x1="70" y1="640.0" x2="1000" y2="640.0" stroke="#e1e0d9" stroke-width="1"/>
+<text x="60" y="644.0" font-size="11" fill="#898781" text-anchor="end" style="font-variant-numeric:tabular-nums">0</text>
+<line x1="70" y1="598.6" x2="1000" y2="598.6" stroke="#e1e0d9" stroke-width="1"/>
+<text x="60" y="602.6" font-size="11" fill="#898781" text-anchor="end" style="font-variant-numeric:tabular-nums">100</text>
+<line x1="70" y1="557.1" x2="1000" y2="557.1" stroke="#e1e0d9" stroke-width="1"/>
+<text x="60" y="561.1" font-size="11" fill="#898781" text-anchor="end" style="font-variant-numeric:tabular-nums">200</text>
+<line x1="70" y1="515.7" x2="1000" y2="515.7" stroke="#e1e0d9" stroke-width="1"/>
+<text x="60" y="519.7" font-size="11" fill="#898781" text-anchor="end" style="font-variant-numeric:tabular-nums">300</text>
+<line x1="70" y1="474.3" x2="1000" y2="474.3" stroke="#e1e0d9" stroke-width="1"/>
+<text x="60" y="478.3" font-size="11" fill="#898781" text-anchor="end" style="font-variant-numeric:tabular-nums">400</text>
+<line x1="70" y1="432.9" x2="1000" y2="432.9" stroke="#e1e0d9" stroke-width="1"/>
+<text x="60" y="436.9" font-size="11" fill="#898781" text-anchor="end" style="font-variant-numeric:tabular-nums">500</text>
+<line x1="70.0" y1="640.0" x2="70.0" y2="645.0" stroke="#c3c2b7" stroke-width="1"/>
+<text x="70.0" y="659.0" font-size="11" fill="#898781" text-anchor="middle" style="font-variant-numeric:tabular-nums">0</text>
+<line x1="154.5" y1="640.0" x2="154.5" y2="645.0" stroke="#c3c2b7" stroke-width="1"/>
+<text x="154.5" y="659.0" font-size="11" fill="#898781" text-anchor="middle" style="font-variant-numeric:tabular-nums">2</text>
+<line x1="239.1" y1="640.0" x2="239.1" y2="645.0" stroke="#c3c2b7" stroke-width="1"/>
+<text x="239.1" y="659.0" font-size="11" fill="#898781" text-anchor="middle" style="font-variant-numeric:tabular-nums">4</text>
+<line x1="323.6" y1="640.0" x2="323.6" y2="645.0" stroke="#c3c2b7" stroke-width="1"/>
+<text x="323.6" y="659.0" font-size="11" fill="#898781" text-anchor="middle" style="font-variant-numeric:tabular-nums">6</text>
+<line x1="408.2" y1="640.0" x2="408.2" y2="645.0" stroke="#c3c2b7" stroke-width="1"/>
+<text x="408.2" y="659.0" font-size="11" fill="#898781" text-anchor="middle" style="font-variant-numeric:tabular-nums">8</text>
+<line x1="492.7" y1="640.0" x2="492.7" y2="645.0" stroke="#c3c2b7" stroke-width="1"/>
+<text x="492.7" y="659.0" font-size="11" fill="#898781" text-anchor="middle" style="font-variant-numeric:tabular-nums">10</text>
+<line x1="577.3" y1="640.0" x2="577.3" y2="645.0" stroke="#c3c2b7" stroke-width="1"/>
+<text x="577.3" y="659.0" font-size="11" fill="#898781" text-anchor="middle" style="font-variant-numeric:tabular-nums">12</text>
+<line x1="661.8" y1="640.0" x2="661.8" y2="645.0" stroke="#c3c2b7" stroke-width="1"/>
+<text x="661.8" y="659.0" font-size="11" fill="#898781" text-anchor="middle" style="font-variant-numeric:tabular-nums">14</text>
+<line x1="746.4" y1="640.0" x2="746.4" y2="645.0" stroke="#c3c2b7" stroke-width="1"/>
+<text x="746.4" y="659.0" font-size="11" fill="#898781" text-anchor="middle" style="font-variant-numeric:tabular-nums">16</text>
+<line x1="830.9" y1="640.0" x2="830.9" y2="645.0" stroke="#c3c2b7" stroke-width="1"/>
+<text x="830.9" y="659.0" font-size="11" fill="#898781" text-anchor="middle" style="font-variant-numeric:tabular-nums">18</text>
+<line x1="915.5" y1="640.0" x2="915.5" y2="645.0" stroke="#c3c2b7" stroke-width="1"/>
+<text x="915.5" y="659.0" font-size="11" fill="#898781" text-anchor="middle" style="font-variant-numeric:tabular-nums">20</text>
+<line x1="1000.0" y1="640.0" x2="1000.0" y2="645.0" stroke="#c3c2b7" stroke-width="1"/>
+<text x="1000.0" y="659.0" font-size="11" fill="#898781" text-anchor="middle" style="font-variant-numeric:tabular-nums">22</text>
+<line x1="70" y1="640.0" x2="1000" y2="640.0" stroke="#c3c2b7" stroke-width="1.2"/>
+<text x="24" y="524" font-size="12" fill="#52514e" text-anchor="middle" transform="rotate(-90 24 524)">MiB</text>
+<line x1="661.8" y1="408.0" x2="661.8" y2="640.0" stroke="#c3c2b7" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="667.8" y="422.0" font-size="11" fill="#898781">压力消退 14s</text>
+<rect x="70" y="408.0" width="676.4" height="232.0" fill="#6250d6" fill-opacity="0.07"/>
+<rect x="70" y="410.0" width="676.4" height="8" rx="4" fill="#6250d6" fill-opacity="0.55"/>
+<text x="78" y="427.0" font-size="11.5" font-weight="600" fill="#6250d6">低优先级冻结 0–16.0s（anon 保留、停止分配/写入）</text>
+<line x1="746.4" y1="408.0" x2="746.4" y2="640.0" stroke="#6250d6" stroke-width="1.4" stroke-dasharray="4 3"/>
+<polygon points="746.4,638.0 741.4,629.0 751.4,629.0" fill="#6250d6"/>
+<text x="754.4" y="632.0" font-size="11" font-weight="600" fill="#6250d6">解冻 16s</text>
+<rect x="70" y="408.0" width="84.5" height="232.0" fill="#d03b3b" fill-opacity="0.09"/>
+<text x="78" y="460.0" font-size="11.5" font-weight="700" fill="#b3261e">■ 重启停顿窗口 2.00s</text>
+<line x1="70" y1="515.7" x2="1000" y2="515.7" stroke="#d03b3b" stroke-width="1.6" stroke-dasharray="7 4"/>
+<text x="994" y="508.7" font-size="11.5" font-weight="600" fill="#b3261e" text-anchor="end">重启需求 300 MiB</text>
+<path d="M70.0,499.1 L74.2,501.0 L78.5,502.8 L82.7,504.6 L86.9,506.4 L91.1,508.3 L95.4,510.1 L99.6,511.9 L103.8,513.7 L108.0,515.5 L112.3,517.4 L116.5,519.2 L120.7,521.0 L125.0,522.8 L129.2,524.7 L133.4,526.5 L137.6,528.3 L141.9,530.1 L146.1,532.0 L150.3,533.8 L154.5,535.6 L158.8,537.4 L163.0,539.2 L167.2,541.1 L171.5,542.9 L175.7,544.7 L179.9,546.5 L184.1,548.4 L188.4,550.2 L192.6,552.0 L196.8,553.8 L201.0,555.7 L205.3,557.5 L209.5,559.3 L213.7,561.1 L218.0,562.9 L222.2,564.8 L226.4,566.6 L230.6,568.4 L234.9,570.2 L239.1,572.1 L243.3,573.9 L247.5,575.7 L251.8,577.5 L256.0,579.3 L260.2,581.2 L264.5,583.0 L268.7,584.8 L272.9,586.6 L277.1,588.5 L281.4,590.3 L285.6,592.1 L289.8,593.9 L294.0,595.8 L298.3,597.6 L302.5,599.4 L306.7,601.2 L311.0,603.0 L315.2,604.9 L319.4,606.7 L323.6,608.5 L327.9,610.3 L332.1,612.2 L336.3,614.0 L340.5,615.8 L344.8,617.6 L349.0,619.5 L353.2,621.3 L357.5,623.1 L361.7,624.9 L365.9,626.7 L370.1,628.6 L374.4,630.4 L378.6,632.2 L382.8,634.0 L387.0,635.9 L391.3,637.7 L395.5,639.5 L399.7,640.0 L404.0,640.0 L408.2,640.0 L412.4,640.0 L416.6,640.0 L420.9,640.0 L425.1,640.0 L429.3,640.0 L433.5,640.0 L437.8,640.0 L442.0,640.0 L446.2,640.0 L450.5,640.0 L454.7,640.0 L458.9,640.0 L463.1,640.0 L467.4,640.0 L471.6,640.0 L475.8,640.0 L480.0,640.0 L484.3,640.0 L488.5,640.0 L492.7,640.0 L497.0,640.0 L501.2,640.0 L505.4,640.0 L509.6,640.0 L513.9,640.0 L518.1,640.0 L522.3,640.0 L526.5,640.0 L530.8,640.0 L535.0,640.0 L539.2,640.0 L543.5,640.0 L547.7,640.0 L551.9,640.0 L556.1,640.0 L560.4,640.0 L564.6,640.0 L568.8,640.0 L573.0,640.0 L577.3,640.0 L581.5,640.0 L585.7,640.0 L590.0,640.0 L594.2,640.0 L598.4,640.0 L602.6,640.0 L606.9,640.0 L611.1,640.0 L615.3,640.0 L619.5,640.0 L623.8,640.0 L628.0,640.0 L632.2,640.0 L636.5,640.0 L640.7,640.0 L644.9,640.0 L649.1,640.0 L653.4,640.0 L657.6,640.0 L661.8,640.0 L666.0,640.0 L670.3,640.0 L674.5,640.0 L678.7,640.0 L683.0,640.0 L687.2,640.0 L691.4,640.0 L695.6,640.0 L699.9,640.0 L704.1,640.0 L708.3,640.0 L712.5,640.0 L716.8,640.0 L721.0,640.0 L725.2,640.0 L729.5,640.0 L733.7,640.0 L737.9,640.0 L742.1,640.0 L746.4,640.0 L750.6,639.9 L754.8,639.9 L759.0,639.9 L763.3,639.9 L767.5,639.9 L771.7,639.9 L776.0,639.9 L780.2,639.9 L784.4,639.9 L788.6,639.9 L792.9,639.9 L797.1,639.9 L801.3,639.9 L805.5,639.9 L809.8,639.9 L814.0,639.9 L818.2,639.9 L822.5,639.9 L826.7,639.9 L830.9,639.9 L835.1,639.9 L839.4,639.9 L843.6,639.9 L847.8,639.9 L852.0,639.9 L856.3,639.9 L860.5,639.9 L864.7,639.9 L869.0,639.9 L873.2,639.9 L877.4,639.9 L881.6,639.9 L885.9,639.9 L890.1,639.9 L894.3,639.9 L898.5,639.9 L902.8,639.9 L907.0,639.9 L911.2,639.9 L915.5,639.9 L919.7,639.9 L923.9,639.9 L928.1,639.9 L932.4,639.9 L936.6,639.9 L940.8,639.9 L945.0,639.9 L949.3,639.9 L953.5,639.9 L957.7,639.9 L962.0,639.9 L966.2,639.9 L970.4,639.9 L974.6,639.9 L978.9,639.9 L983.1,639.9 L987.3,639.9 L991.5,639.9 L995.8,639.9 L1000.0,639.9" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.95"><title>待回写共享脏页积压（MiB）</title></path>
+<path d="M70.0,550.5 L74.2,548.7 L78.5,547.0 L82.7,545.2 L86.9,543.4 L91.1,541.6 L95.4,539.8 L99.6,538.0 L103.8,536.3 L108.0,534.5 L112.3,532.7 L116.5,530.9 L120.7,529.1 L125.0,527.4 L129.2,525.6 L133.4,523.8 L137.6,522.0 L141.9,520.2 L146.1,518.4 L150.3,516.7 L154.5,514.9 L158.8,637.4 L163.0,635.6 L167.2,633.8 L171.5,632.0 L175.7,630.3 L179.9,628.5 L184.1,626.7 L188.4,624.9 L192.6,623.1 L196.8,621.4 L201.0,619.6 L205.3,617.8 L209.5,616.0 L213.7,614.2 L218.0,612.5 L222.2,610.7 L226.4,608.9 L230.6,607.1 L234.9,505.9 L239.1,504.1 L243.3,502.3 L247.5,500.6 L251.8,498.8 L256.0,497.0 L260.2,495.2 L264.5,493.4 L268.7,491.6 L272.9,489.9 L277.1,488.1 L281.4,486.3 L285.6,484.5 L289.8,482.7 L294.0,481.0 L298.3,479.2 L302.5,477.4 L306.7,475.6 L311.0,473.8 L315.2,472.0 L319.4,470.3 L323.6,468.5 L327.9,466.7 L332.1,464.9 L336.3,463.1 L340.5,461.4 L344.8,459.6 L349.0,457.8 L353.2,456.0 L357.5,454.2 L361.7,452.5 L365.9,450.7 L370.1,448.9 L374.4,447.1 L378.6,445.3 L382.8,443.5 L387.0,441.8 L391.3,440.0 L395.5,438.2 L399.7,437.7 L404.0,437.8 L408.2,437.8 L412.4,437.9 L416.6,437.9 L420.9,438.0 L425.1,438.0 L429.3,438.0 L433.5,438.1 L437.8,438.1 L442.0,438.2 L446.2,438.2 L450.5,438.2 L454.7,438.3 L458.9,438.3 L463.1,438.4 L467.4,438.4 L471.6,438.4 L475.8,438.5 L480.0,438.5 L484.3,438.6 L488.5,438.6 L492.7,438.7 L497.0,438.7 L501.2,438.7 L505.4,438.7 L509.6,438.7 L513.9,438.7 L518.1,438.7 L522.3,438.7 L526.5,438.7 L530.8,438.7 L535.0,438.7 L539.2,438.7 L543.5,438.7 L547.7,438.7 L551.9,438.7 L556.1,438.7 L560.4,438.7 L564.6,438.7 L568.8,438.7 L573.0,438.7 L577.3,438.7 L581.5,438.7 L585.7,438.7 L590.0,438.7 L594.2,438.7 L598.4,438.7 L602.6,438.7 L606.9,438.7 L611.1,438.7 L615.3,438.7 L619.5,438.7 L623.8,438.7 L628.0,438.7 L632.2,438.7 L636.5,438.7 L640.7,438.7 L644.9,438.7 L649.1,438.7 L653.4,438.7 L657.6,438.7 L661.8,438.7 L666.0,438.7 L670.3,438.7 L674.5,438.7 L678.7,438.7 L683.0,438.7 L687.2,438.7 L691.4,438.7 L695.6,438.7 L699.9,438.7 L704.1,438.7 L708.3,438.7 L712.5,438.7 L716.8,438.7 L721.0,438.7 L725.2,438.7 L729.5,438.7 L733.7,438.7 L737.9,438.7 L742.1,438.7 L746.4,438.7 L750.6,438.8 L754.8,438.9 L759.0,438.9 L763.3,438.9 L767.5,439.0 L771.7,439.0 L776.0,439.1 L780.2,439.1 L784.4,439.2 L788.6,439.2 L792.9,439.2 L797.1,439.3 L801.3,439.3 L805.5,439.4 L809.8,439.4 L814.0,439.4 L818.2,439.5 L822.5,439.5 L826.7,439.6 L830.9,439.6 L835.1,439.7 L839.4,439.7 L843.6,439.7 L847.8,439.8 L852.0,439.8 L856.3,439.9 L860.5,439.9 L864.7,439.9 L869.0,440.0 L873.2,440.0 L877.4,440.1 L881.6,440.1 L885.9,440.1 L890.1,440.2 L894.3,440.2 L898.5,440.3 L902.8,440.3 L907.0,440.4 L911.2,440.4 L915.5,440.4 L919.7,440.5 L923.9,440.5 L928.1,440.6 L932.4,440.6 L936.6,440.6 L940.8,440.7 L945.0,440.7 L949.3,440.8 L953.5,440.8 L957.7,440.9 L962.0,440.9 L966.2,440.9 L970.4,441.0 L974.6,441.0 L978.9,441.1 L983.1,441.1 L987.3,441.1 L991.5,441.2 L995.8,441.2 L1000.0,441.3" fill="none" stroke="#2a78d6" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><title>即时流动性 = 空闲 + 干净缓存（MiB）</title></path>
+<circle cx="154.5" cy="515.7" r="5.5" fill="#d03b3b" stroke="#fcfcfb" stroke-width="2"><title>重启内存落实 t=2.00s，等待停顿 2.00s</title></circle>
+<text x="164.5" y="489.7" font-size="12" font-weight="700" fill="#0b0b0b" text-anchor="start" paint-order="stroke" stroke="#fcfcfb" stroke-width="3.5" stroke-linejoin="round">内存落实 t=2.00s</text>
+<circle cx="234.9" cy="505.9" r="3.4" fill="#52514e" stroke="#fcfcfb" stroke-width="1.6"><title>旧进程于 3.80s 退出，释放 240 MiB 匿名内存（只能随进程退出释放）</title></circle>
+<text x="246.9" y="530.9" font-size="11" font-weight="600" fill="#52514e" text-anchor="start" paint-order="stroke" stroke="#fcfcfb" stroke-width="3.5" stroke-linejoin="round">旧进程退出 +240 MiB</text>
+<circle cx="1008" cy="441.3" r="3" fill="#2a78d6"/><text x="1016" y="445.3" font-size="11.5" font-weight="600" fill="#52514e">流动性 480</text>
+<circle cx="1008" cy="636.0" r="3" fill="#eb6834"/><text x="1016" y="640.0" font-size="11.5" font-weight="600" fill="#52514e">脏页 0</text>
+<text x="70" y="686.0" font-size="11" fill="#898781">确定性仿真（dt=0.1s）；共享文件缓存按全节点单一账本计量、回收只扣一次；逐时刻数值与核对项见 JSON / Markdown 报告。</text>
+</svg>
